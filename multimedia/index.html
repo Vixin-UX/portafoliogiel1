@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contenido multimedia · Giel</title>
+<meta name="description" content="Reels, edición de video y motion graphics por Giel.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  .reels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+    align-items: start;
+  }
+  .reel-card {
+    background: #2f196d;
+    border: 2px solid #2f196d;
+    border-radius: 20px;
+    overflow: hidden;
+    color: #fff;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .reel-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(47, 25, 109, .22);
+    border-color: #ff551a;
+  }
+  .reel-video {
+    width: 100%;
+    height: auto;
+    max-height: 82vh;
+    background: #1d0e47;
+    display: block;
+    object-fit: contain;
+  }
+  .reel-info {
+    padding: 1.1rem 1.2rem;
+  }
+  .reel-info h3 {
+    margin: 0 0 .35rem;
+    font-size: 1.1rem;
+    color: #fff;
+  }
+  .reel-info p {
+    margin: 0 0 .8rem;
+    font-size: .9rem;
+    opacity: .85;
+  }
+  .reel-tag {
+    display: inline-block;
+    background: #ff551a;
+    color: #2f196d;
+    font-weight: 800;
+    font-size: .75rem;
+    padding: .25rem .7rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+<div class="cur" id="cur"></div><div class="dot" id="dot"></div>
+<nav aria-label="Principal">
+  <a href="../index.html"><img src="../assets/img/logo.png" alt="giel — inicio"></a>
+  <div class="lk">
+    <a href="../index.html">Inicio</a>
+    <a href="../sobre-mi.html">Sobre mí</a>
+    <a href="../servicios.html">Servicios</a>
+    <a href="../portafolio.html" class="on">Portafolio</a>
+    <a class="bt" href="../contacto.html">Hablemos ↗</a>
+  </div>
+</nav>
+
+<header class="ph">
+  <div class="wrap">
+    <p class="eb">Portafolio / Audiovisual</p>
+    <h1>Contenido multimedia</h1>
+    <p>Selección de reels, edición dinámica y motion graphics diseñados para captar atención en segundos.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="reels-grid">
+      
+      <!-- REEL 1 -->
+      <article class="reel-card">
+        <video class="reel-video" controls playsinline preload="metadata">
+          <source src="reels/reelbumix.mp4#t=0.1" type="video/mp4">
+          Tu navegador no soporta reproducción de video.
+        </video>
+        <div class="reel-info">
+          <h3>Reel · Bumix</h3>
+          <p>Montaje rítmico, transiciones y diseño sonoro para redes sociales.</p>
+          <span class="reel-tag">Reels</span>
+        </div>
+      </article>
+
+      <!-- REEL 2 -->
+      <article class="reel-card">
+        <video class="reel-video" controls playsinline preload="metadata">
+          <source src="reels/Reels Onkos.mp4#t=0.1" type="video/mp4">
+          Tu navegador no soporta reproducción de video.
+        </video>
+        <div class="reel-info">
+          <h3>Reel · Onkos</h3>
+          <p>Animación gráfica y narrativa visual enfocada en retención.</p>
+          <span class="reel-tag">Motion</span>
+        </div>
+      </article>
+
+      <!-- REEL 3 -->
+      <article class="reel-card">
+        <video class="reel-video" controls playsinline preload="metadata">
+          <source src="reels/Reels Refuerza.mp4#t=0.1" type="video/mp4">
+          Tu navegador no soporta reproducción de video.
+        </video>
+        <div class="reel-info">
+          <h3>Reel · Refuerza</h3>
+          <p>Adaptación visual de identidad de marca a formato vertical.</p>
+          <span class="reel-tag">Social Media</span>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="row" style="margin-top:2.5rem">
+      <a class="btn o" href="../portafolio.html">← Volver al portafolio</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p style="margin:0 0 .6rem"><b>giel</b> · Diseñadora gráfica e ilustradora · Lima, Perú</p>
+  <p style="margin:0"><a href="../index.html">Inicio</a> · <a href="../sobre-mi.html">Sobre mí</a> · <a href="../servicios.html">Servicios</a> · <a href="../portafolio.html">Portafolio</a> · <a href="../contacto.html">Contacto</a></p>
+  <p style="margin:.8rem 0 0;opacity:.7">© 2026 Giel. Todos los derechos reservados.</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
