@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infografías · Giel</title>
+<meta name="description" content="Diseño de infografías, visualización de datos y piezas editoriales por Giel.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.8rem;
+    align-items: start;
+  }
+  .info-card {
+    background: #2f196d;
+    border: 2px solid #2f196d;
+    border-radius: 20px;
+    overflow: hidden;
+    color: #fff;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(47, 25, 109, .22);
+    border-color: #ff551a;
+  }
+  .info-thumb {
+    width: 100%;
+    max-height: 440px;
+    background: #1d0e47;
+    display: block;
+    object-fit: cover;
+    object-position: top center;
+    cursor: zoom-in;
+  }
+  .info-body {
+    padding: 1.15rem 1.25rem;
+  }
+  .info-body h3 {
+    margin: 0 0 .35rem;
+    font-size: 1.1rem;
+    color: #fff;
+  }
+  .info-body p {
+    margin: 0 0 .9rem;
+    font-size: .9rem;
+    opacity: .86;
+  }
+  .info-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+  }
+  .info-tag {
+    display: inline-block;
+    background: #ff551a;
+    color: #2f196d;
+    font-weight: 800;
+    font-size: .75rem;
+    padding: .25rem .7rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+  }
+  .info-zoom {
+    background: transparent;
+    border: 1.5px solid rgba(255, 255, 255, .35);
+    color: #fff;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: .78rem;
+    padding: .28rem .68rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease, color .2s ease;
+  }
+  .info-zoom:hover {
+    background: #ff551a;
+    border-color: #ff551a;
+    color: #2f196d;
+  }
+
+  /* Visor ampliado para leer infografías con detalle */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(18, 8, 46, .9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    z-index: 9999;
+    overflow: auto;
+  }
+  .lightbox.open {
+    display: flex;
+  }
+  .lightbox-box {
+    position: relative;
+    max-width: min(920px, 95vw);
+    max-height: 90vh;
+    background: #2f196d;
+    border: 2px solid #ff551a;
+    border-radius: 18px;
+    padding: 1rem;
+    overflow: auto;
+    color: #fff;
+  }
+  .lightbox-box img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 0 auto;
+  }
+  .lightbox-cap {
+    margin-top: .75rem;
+    font-size: .95rem;
+    font-weight: 600;
+    text-align: center;
+  }
+  .lightbox-close {
+    position: sticky;
+    float: right;
+    top: 0;
+    background: #ff551a;
+    color: #2f196d;
+    border: 0;
+    border-radius: 999px;
+    width: 36px;
+    height: 36px;
+    font-weight: 900;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: .5rem;
+  }
+</style>
+</head>
+<body>
+<div class="cur" id="cur"></div><div class="dot" id="dot"></div>
+<nav aria-label="Principal">
+  <a href="../index.html"><img src="../assets/img/logo.png" alt="giel — inicio"></a>
+  <div class="lk">
+    <a href="../index.html">Inicio</a>
+    <a href="../sobre-mi.html">Sobre mí</a>
+    <a href="../servicios.html">Servicios</a>
+    <a href="../portafolio.html" class="on">Portafolio</a>
+    <a class="bt" href="../contacto.html">Hablemos ↗</a>
+  </div>
+</nav>
+
+<header class="ph">
+  <div class="wrap">
+    <p class="eb">Portafolio / Visualización de información</p>
+    <h1>Infografías</h1>
+    <p>Síntesis visual, jerarquía tipográfica y datos complejos convertidos en piezas claras y memorables.</p>
+    <div class="row"><a class="btn" href="#proceso">Ver los procesos ↓</a></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="info-grid">
+
+      <!-- INFOGRAFÍA 1 (PNG): Lionel Messi -->
+      <article class="info-card">
+        <img class="info-thumb" src="/infografias/img/infografía1.png" alt="Infografía 01 · Lionel Messi" data-title="Infografía 01 · Lionel Messi — Trayectoria y datos">
+        <div class="info-body">
+          <h3>Lionel Messi · Trayectoria y datos</h3>
+          <p>Visualización de hitos, estadísticas y momentos clave de la carrera de Lionel Messi con lectura ágil.</p>
+          <div class="info-meta">
+            <span class="info-tag">Lionel Messi</span>
+            <button type="button" class="info-zoom" data-src="/infografias/img/infografía1.png" data-title="Infografía 01 · Lionel Messi — Trayectoria y datos">Ampliar ↗</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- INFOGRAFÍA 2 (PNG): Lionel Messi -->
+      <article class="info-card">
+        <img class="info-thumb" src="/infografias/img/infografía2.png" alt="Infografía 02 · Lionel Messi" data-title="Infografía 02 · Lionel Messi — Palmarés y análisis">
+        <div class="info-body">
+          <h3>Lionel Messi · Palmarés y análisis</h3>
+          <p>Síntesis editorial de logros, registros y aporte en cancha organizada en bloques visuales jerarquizados.</p>
+          <div class="info-meta">
+            <span class="info-tag">Lionel Messi</span>
+            <button type="button" class="info-zoom" data-src="/infografias/img/infografía2.png" data-title="Infografía 02 · Lionel Messi — Palmarés y análisis">Ampliar ↗</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- INFOGRAFÍA 3 (JPG): Refuerza · Fenómeno del Niño -->
+      <article class="info-card">
+        <img class="info-thumb" src="/infografias/img/infografía3.jpg" alt="Infografía 03 · Refuerza contra el Fenómeno del Niño" data-title="Infografía 03 · Refuerza — Prevención ante el Fenómeno del Niño">
+        <div class="info-body">
+          <h3>Refuerza · Fenómeno del Niño</h3>
+          <p>Pieza informativa de campaña sobre prevención, refuerzo estructural y mitigación de riesgos ante el Fenómeno del Niño.</p>
+          <div class="info-meta">
+            <span class="info-tag">Refuerza · Niño</span>
+            <button type="button" class="info-zoom" data-src="/infografias/img/infografía3.jpg" data-title="Infografía 03 · Refuerza — Prevención ante el Fenómeno del Niño">Ampliar ↗</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- INFOGRAFÍA 4 (JPG): Refuerza · Fenómeno del Niño -->
+      <article class="info-card">
+        <img class="info-thumb" src="/infografias/img/infografía4.jpg" alt="Infografía 04 · Refuerza contra el Fenómeno del Niño" data-title="Infografía 04 · Refuerza — Soluciones y acción ante el Fenómeno del Niño">
+        <div class="info-body">
+          <h3>Refuerza · Soluciones y acción</h3>
+          <p>Guía visual de campaña con recomendaciones técnicas y medidas preventivas para enfrentar el Fenómeno del Niño.</p>
+          <div class="info-meta">
+            <span class="info-tag">Refuerza · Niño</span>
+            <button type="button" class="info-zoom" data-src="/infografias/img/infografía4.jpg" data-title="Infografía 04 · Refuerza — Soluciones y acción ante el Fenómeno del Niño">Ampliar ↗</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="row" style="margin-top:2.5rem">
+      <a class="btn o" href="../portafolio.html">← Volver al portafolio</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROCESO DE CADA INFOGRAFÍA: guarda tus archivos en infografias/proceso/info1/, info2/... como 1.jpg, 2.jpg... -->
+<section class="dk" id="proceso">
+  <div class="wrap">
+    <p class="eb">Detrás de cada pieza</p>
+    <h2><span class="hl">Proc</span>esos</h2>
+    <p style="max-width:56ch;margin:0 0 2rem">Investigación, jerarquía de la información, boceto y acabado final de cada infografía.</p>
+      <div class="pz-block">
+        <div class="pz-head"><h3>Messi · Trayectoria y datos</h3><span>Infografía 01</span></div>
+        <div class="pz-grid" data-path="proceso/info1/" data-max="10" data-name="Messi · Trayectoria y datos"></div>
+      </div>
+      <div class="pz-block">
+        <div class="pz-head"><h3>Messi · Palmarés y análisis</h3><span>Infografía 02</span></div>
+        <div class="pz-grid" data-path="proceso/info2/" data-max="10" data-name="Messi · Palmarés y análisis"></div>
+      </div>
+      <div class="pz-block">
+        <div class="pz-head"><h3>Refuerza · Fenómeno del Niño</h3><span>Infografía 03</span></div>
+        <div class="pz-grid" data-path="proceso/info3/" data-max="10" data-name="Refuerza · Fenómeno del Niño"></div>
+      </div>
+      <div class="pz-block">
+        <div class="pz-head"><h3>Refuerza · Soluciones y acción</h3><span>Infografía 04</span></div>
+        <div class="pz-grid" data-path="proceso/info4/" data-max="10" data-name="Refuerza · Soluciones y acción"></div>
+      </div>
+  </div>
+</section>
+
+<!-- Visor modal para ver cada infografía en tamaño grande -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de infografía">
+  <div class="lightbox-box">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-cap" id="lightboxCap"></p>
+  </div>
+</div>
+
+<footer>
+  <p style="margin:0 0 .6rem"><b>giel</b> · Diseñadora gráfica e ilustradora · Lima, Perú</p>
+  <p style="margin:0"><a href="../index.html">Inicio</a> · <a href="../sobre-mi.html">Sobre mí</a> · <a href="../servicios.html">Servicios</a> · <a href="../portafolio.html">Portafolio</a> · <a href="../contacto.html">Contacto</a></p>
+  <p style="margin:.8rem 0 0;opacity:.7">© 2026 Giel. Todos los derechos reservados.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/proceso.js"></script>
+<script>
+  (function () {
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbCap = document.getElementById('lightboxCap');
+    const lbClose = document.getElementById('lightboxClose');
+
+    function abrir(src, titulo) {
+      lbImg.src = src;
+      lbImg.alt = titulo || 'Infografía';
+      lbCap.textContent = titulo || '';
+      lb.classList.add('open');
+    }
+
+    function cerrar() {
+      lb.classList.remove('open');
+      lbImg.src = '';
+    }
+
+    document.querySelectorAll('.info-zoom, .info-thumb').forEach(el => {
+      el.addEventListener('click', () => {
+        const src = el.getAttribute('data-src') || el.getAttribute('src');
+        const title = el.getAttribute('data-title') || el.getAttribute('alt');
+        if (src) abrir(src, title);
+      });
+    });
+
+    lbClose.addEventListener('click', cerrar);
+    lb.addEventListener('click', e => {
+      if (e.target === lb) cerrar();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && lb.classList.contains('open')) cerrar();
+    });
+  })();
+</script>
+</body>
+</html>

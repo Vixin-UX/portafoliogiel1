@@ -1,0 +1,3 @@
+Guarda aqui el proceso de la infografia "Messi · Palmarés y análisis".
+Nombra los archivos en orden: 1.jpg, 2.jpg, 3.jpg ... (tambien funcionan .png, .webp y .mp4).
+Se mostraran automaticamente en infografias/index.html como "Paso 1", "Paso 2"...
