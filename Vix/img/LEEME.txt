@@ -1,4 +1,0 @@
-Coloca aqui tus archivos PNG:
-- antes.png (boceto inicial)
-- lineart.png (limpieza de trazo y detalles)
-- despues.png (acabado final en escala de grises)
