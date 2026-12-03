@@ -1,0 +1,4 @@
+Guarda aqui el proceso del reel de Bumix.
+Nombra los archivos en orden: 1.jpg, 2.jpg, 3.jpg ... (tambien funcionan .png, .webp y .mp4).
+Se mostraran automaticamente en multimedia/index.html, como "Paso 1", "Paso 2"...
+Maximo 10 archivos por marca (puedes cambiarlo con data-max en el HTML).
